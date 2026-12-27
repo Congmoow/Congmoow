@@ -13,7 +13,7 @@ Currently seeking **client / desktop development internships (Rust / C# / cross-
 
 `Rust` · `C# / .NET` · `TypeScript`
 
-[**Email**](mailto:congmoow@gmail.com) · **Open to Internships**
+**[congmoow@gmail.com](mailto:congmoow@gmail.com)** · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com) · **Open to Internships**
 
 ---
 
