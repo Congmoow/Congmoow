@@ -2,52 +2,118 @@
   <strong>简体中文</strong> · <a href="./README.en.md">English</a>
 </div>
 
-## 你好，我是王忠武（Congmoow）
+# 王忠武 · Congmoow
 
-2027 届软件工程本科在读（浙江水利水电学院），正在寻找 **客户端 / 桌面开发（Rust / C# / 跨平台）** 实习机会。  
-专注构建 **本地优先桌面应用**、**高性能交互编辑器** 与 **AI 研发工具链**，同时具备多语言全栈与后端契约协作能力，重视渲染性能、架构演进与可验证的工程质量。
+**跨平台桌面应用 / 系统工程 / AI 开发工具**
 
-<p>
-  <img src="https://img.shields.io/badge/Rust-171717?style=flat&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/C%23%20%2F%20.NET_8-171717?style=flat&logo=dotnet&logoColor=8B68FF" alt="C# / .NET 8" />
-  <img src="https://img.shields.io/badge/TypeScript-171717?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tauri_2-171717?style=flat&logo=tauri&logoColor=24C8D8" alt="Tauri 2" />
-  <img src="https://img.shields.io/badge/Avalonia_UI-171717?style=flat&logo=avaloniaui&logoColor=C084FC" alt="Avalonia UI" />
-  <img src="https://img.shields.io/badge/React-171717?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/SQLite-171717?style=flat&logo=sqlite&logoColor=44A8E0" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Go-171717?style=flat&logo=go&logoColor=00ADD8" alt="Go" />
-  <img src="https://img.shields.io/badge/Docker-171717?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
-</p>
+浙江水利水电学院 · 2027 届软件工程本科在读
 
-📫 [congmoow@gmail.com](mailto:congmoow@gmail.com) · 💼 Open to Internships
+专注构建本地优先、高性能、可验证的软件系统，从桌面交互与原生运行时，到可信数据与多语言服务架构。  
+目前寻求 **客户端 / 桌面开发（Rust / C# / 跨平台）实习机会**。
+
+`Rust` · `C# / .NET` · `TypeScript`
+
+[**Email**](mailto:congmoow@gmail.com) · **Open to Internships**
 
 ---
 
-### 主力项目
+## 01 / 主力项目
 
-#### [QuestPilot](https://github.com/Congmoow/QuestPilot) — 本地优先 AI 题库与学习工作台 · [Releases](https://github.com/Congmoow/QuestPilot/releases)
+### [MedProvenance](https://github.com/Congmoow/MedProvenance)
 
-> `Rust 2024` · `Tauri 2` · `React 19` · `TypeScript` · `SQLite (sqlx WAL)` · `Vercel AI SDK` · `Typst`
+**医学影像数据集可信版本管理与溯源平台** · `ACTIVE DEVELOPMENT`
 
-持续迭代投入最深的代表作，由早期 Electron 版本（v1.9）完整重构演进为单二进制 **Tauri 2 + Rust** 桌面工作台，支持旧库无损迁移与 GitHub Releases 应用内自动更新：
-- **模块化 Rust 内核与强类型 IPC**：拆分为 7 个职责清晰的 Rust Crate（`qp-domain` 到 `qp-mcp`），通过 `tauri-specta` 自动生成前后端类型绑定并接入 CI 零漂移校验，前端严控 `< 250 KB gzip` 首包预算。
-- **纵深安全与流式 AI 引擎**：通过 Rust 安全代理结合 OS Keyring 隔离注入多配置 API 密钥（零明文落盘 + 同源 SSRF 校验），配合 Vercel AI SDK 实现流式问答、结构化流式导入、实时中止取消及原生 Windows Shell 集成。
-- **纯离线文档与学习闭环**：纯 Rust 解析 Word / PDF / Excel 文档，集成 FSRS-5 间隔重复、BLAKE3 与语义混合去重、嵌入式 Typst 离线试卷排版，以及可供外部 Agent 调用的本地 HTTP MCP 服务。
+面向医学影像科研团队的桌面工作台与 Web 审阅门户，目标是精确追溯每次实验使用的数据版本、变更历史及完整性证明。
 
----
+<a href="https://github.com/Congmoow/MedProvenance">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/medprovenance-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/medprovenance-light.svg" />
+    <img src="./assets/medprovenance-light.svg" alt="MedProvenance 目标版本生命周期示意：工作区、暂存、冻结快照、核验与发布" width="100%" />
+  </picture>
+</a>
 
-### 其他代表项目
+`C# / .NET 10` · `Avalonia 11` · `Rust` · `Next.js` · `PostgreSQL` · `Besu`
 
-| 项目 | 简介与核心工程亮点 | 关键技术 |
+- **可信版本管理**：内容寻址、增量变更集、双层 Manifest 与 Merkle 证明，设计链下版本冻结与链上发布承诺解耦的流程。
+- **双端协作**：规划 Avalonia 桌面科研工作台、Next.js Web 审阅门户及 DICOM / NIfTI 专业影像检视。
+- **契约先行**：以 OpenAPI、SQL 约束与可重复验证作为实现基线。
+
+**阶段性验证成果（2026-12-26 协议与基础设施基线）**
+
+| ~40 MB → ~25 KB | 42 张表 | 12/12 · 15/15 |
 | :--- | :--- | :--- |
-| **[FlowForge](https://github.com/Congmoow/FlowForge)** | **跨平台节点式可视化 AI 工作流编辑器**（[Releases](https://github.com/Congmoow/FlowForge/releases)）。自绘画布引入视口剔除与增量绘制，Windows Release 实窗 1,000 节点压测平均 **59.9 FPS**（冷启动 ~1.03s，100 节点加载中位数 3.07ms）；Core 层基于 Kahn 拓扑排序与每边独立 `Channel` 实现流式 DAG 调度与有界背压；支持 `AssemblyLoadContext` 隔离的可卸载插件、DPAPI/系统密钥链适配与完整 ADR 文档。 | `C#` `.NET 8` `Avalonia 11` `ReactiveUI` `xUnit` |
-| **[RepoMapper](https://github.com/Congmoow/RepoMapper)** | **面向 AI Coding Agent 的本地代码结构 MCP 服务器与 CLI**。零 API Key、零源码上传，本地构建 TS/JS/Python/Go 依赖图并借 `chokidar` 增量刷新；提供 12 个 stdio MCP 工具（上下文、符号检索、扇入/扇出、核心 Hub、变更影响面与最短依赖链），支持一键接入 Claude Code、Cursor 与 Codex。 | `TypeScript` `Node.js` `MCP` `CLI` `Vitest` |
-| **[UniMart](https://github.com/Congmoow/UniMart)** | **校园二手交易平台（多语言后端架构重构）**。将早期 `Node/Prisma` 课程实训项目重构为契约驱动的多语言系统（`OpenAPI 3.0` + `JSON Schema` 生成 TS/Go 类型）：Go REST API（`chi`/`pgx`）、Go WebSocket 网关（Redis Pub/Sub）、Meilisearch 搜索同步与 Go+Rust 异步图片压缩（AVIF/WebP），落地双 Token 吊销、版本化 SQL 迁移及 Docker 全链路回归。 | `Go` `TypeScript` `React` `Rust` `PostgreSQL` `Redis` `Docker` |
+| 100K prostatex 场景顶层清单体积，非总存储量 | 原生 PostgreSQL 建库与约束验证 | Rust 哈希引擎测试 · 合约测试通过 |
+
+> **当前进度：** 契约、协议参考实现与验证基线已就绪；业务系统仍在开发准备阶段。图为目标设计，并非已上线界面。
+
+[源码](https://github.com/Congmoow/MedProvenance) · [目标架构](https://github.com/Congmoow/MedProvenance/blob/main/docs/09-target-architecture-and-transition-plan.md) · [契约索引](https://github.com/Congmoow/MedProvenance/blob/main/docs/contracts/README.md) · [数据库验收](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) · [协议验证](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-d091-protocol-hashes.json)
 
 ---
 
-### 工程实践
+## 02 / 代表作品
 
-- **客户端性能与体验边界**：关注渲染帧率、冷启动与包体预算（如 `Avalonia` 视口虚拟化实窗压测 1,000 节点 ~60 FPS、`Tauri 2` 单二进制交付与 `< 250 KB gzip` 前端首包预算）。
-- **跨语言契约与平滑演进**：以 `tauri-specta`、`OpenAPI`、`JSON Schema` 作为单一事实源，配合分层解耦与 `GitHub Actions` 零漂移门禁，保障长期重构与无损数据迁移。
-- **本地安全与可验证质量**：实践 OS 密钥链隔离（DPAPI / Keyring）、SSRF 与路径穿越防护、`SQLite WAL` 快照安全、可卸载插件隔离，并配套单测、`proptest`、`Playwright` E2E、Docker 回归与 ADR 架构决策文档。
+### [QuestPilot](https://github.com/Congmoow/QuestPilot)
+
+**本地优先的 AI 题库与学习工作台** · `v2 Beta`
+
+从 Electron v1.9 演进至 Tauri 2 + Rust 的长期项目，提供题库管理、流式 AI 辅助、记忆复习与本地学习分析。
+
+<a href="https://github.com/Congmoow/QuestPilot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-light.png" />
+    <img src="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-light.png" alt="QuestPilot 真实应用界面：学习分析看板" width="100%" />
+  </picture>
+</a>
+
+`Rust 2024` · `Tauri 2` · `React 19` · `TypeScript` · `SQLite`
+
+- 7 个 Rust Crate、tauri-specta 强类型 IPC 与 CI 契约检查，支持旧库迁移与应用内更新。
+- Rust 安全代理、系统密钥管理、流式问答与可取消结构化导入；配套离线文档解析、FSRS-5 及 Typst 排版。
+- 已有学习者用于课程复习与模拟机考，并基于项目进行二次开发。
+
+[源码](https://github.com/Congmoow/QuestPilot) · [Tauri 2 Beta](https://github.com/Congmoow/QuestPilot/releases/tag/v2.0.0-beta.3) · [用户反馈](https://github.com/Congmoow/QuestPilot/issues/17)
+
+### [FlowForge](https://github.com/Congmoow/FlowForge)
+
+**跨平台节点式 AI 工作流编辑器** · `v0.1.0`
+
+以 Avalonia 自绘画布、类型化端口与流式 DAG 运行时，将可视化编辑和可观察的节点执行结合起来。
+
+<a href="https://github.com/Congmoow/FlowForge"><img src="https://raw.githubusercontent.com/Congmoow/FlowForge/main/docs/assets/flowforge-screenshot.png" alt="FlowForge 真实 Windows Release 压力画布与性能 HUD" width="100%" /></a>
+
+`C#` · `.NET 8` · `Avalonia 11` · `ReactiveUI`
+
+| 59.93 FPS | ~1.03 s | 3.07 ms |
+| :--- | :--- | :--- |
+| 1,000 节点实窗平均帧率 | 冷启动至窗口 Opened | 100 节点工作流加载中位数 |
+
+- 自绘画布、视口剔除与 retained draw operations；Kahn DAG 调度、每边 Channel 和协作式取消。
+- 可卸载插件隔离、系统密钥服务与版本化工作流格式。
+
+以上为 Windows Release 特定场景实测，环境与原始数据见仓库报告。
+
+[源码](https://github.com/Congmoow/FlowForge) · [下载](https://github.com/Congmoow/FlowForge/releases) · [视频演示](https://github.com/Congmoow/FlowForge/blob/main/docs/assets/flowforge-demo.mp4) · [性能证据](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html)
+
+---
+
+## 03 / 更多项目
+
+| 项目 | 核心能力 |
+| :--- | :--- |
+| **[RepoMapper](https://github.com/Congmoow/RepoMapper)** | 本地 MCP 服务与 CLI，为 AI 编程助手提供增量更新的代码依赖图、符号搜索与变更影响分析。 `TypeScript` · `Node.js` · `MCP` |
+| **[UniMart](https://github.com/Congmoow/UniMart)** | 契约驱动的校园交易系统，从 Node/Prisma 演进至 Go 服务与 Rust 图像处理，整合实时消息、搜索与可观测性。 `Go` · `Rust` · `React` · `PostgreSQL` |
+
+---
+
+## 04 / 工程能力
+
+| 方向 | 技术体系 |
+| :--- | :--- |
+| 桌面与系统 | Rust · C# / .NET · Tauri · Avalonia |
+| 前端与交互 | TypeScript · React · Next.js |
+| 服务与数据 | Go · PostgreSQL · SQLite · Redis · Docker |
+| 工程质量 | OpenAPI / JSON Schema · GitHub Actions · xUnit / Vitest · ADR |
+
+以 **契约驱动、可验证性能、可持续架构演进与本地数据安全** 为工程实践主线，重视可复现的测试与真实的交付证据。
