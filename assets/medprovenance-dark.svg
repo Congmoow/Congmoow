@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 344" role="img" aria-labelledby="title desc">
+<title id="title">MedProvenance — target version lifecycle</title>
+<desc id="desc">Planned workflow: workspace, stage changes, freeze snapshot, then verify and release. Off-chain content addressing and manifest, with an on-chain publication commitment.</desc>
+<rect x="1" y="1" width="998" height="342" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif">
+<text x="30" y="39" fill="#79B8FF" font-size="13" font-weight="600" letter-spacing="2">MEDPROVENANCE / TARGET WORKFLOW</text>
+<text x="30" y="83" fill="#F0F6FC" font-size="32" font-weight="700">Verifiable dataset versioning</text>
+<text x="30" y="111" fill="#9BA7B5" font-size="16">From mutable research files to reproducible, verifiable snapshots</text>
+<g fill="#161B22" stroke="#30363D" stroke-width="1.5">
+  <rect x="30" y="139" width="206" height="92" rx="10"/>
+  <rect x="274" y="139" width="206" height="92" rx="10"/>
+  <rect x="518" y="139" width="206" height="92" rx="10"/>
+</g>
+<rect x="762" y="139" width="208" height="92" rx="10" fill="#192D42" stroke="#79B8FF" stroke-width="1.5"/>
+<g font-size="12" fill="#9BA7B5" font-weight="600" letter-spacing="1">
+  <text x="47" y="163">01 / WORKSPACE</text><text x="291" y="163">02 / STAGING</text>
+  <text x="535" y="163">03 / COMMIT</text><text x="779" y="163" fill="#79B8FF">04 / RELEASE</text>
+</g>
+<g font-size="17" font-weight="600" fill="#F0F6FC">
+  <text x="47" y="187">Import &amp; edit</text><text x="291" y="187">Select changes</text>
+  <text x="535" y="187">Freeze snapshot</text><text x="779" y="187">Verify &amp; publish</text>
+</g>
+<g font-size="12" fill="#9BA7B5">
+  <text x="47" y="210">DICOM · NIfTI · annotations</text><text x="291" y="210">Changeset · partial staging</text>
+  <text x="535" y="210">Manifest · Merkle root</text><text x="779" y="210">Integrity · commitment</text>
+</g>
+<g fill="none" stroke="#607D9A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M244 185H266m-5-5 5 5-5 5M488 185H510m-5-5 5 5-5 5M732 185H754m-5-5 5 5-5 5"/>
+</g>
+<rect x="30" y="252" width="694" height="55" rx="8" fill="#161B22" stroke="#30363D"/>
+<rect x="762" y="252" width="208" height="55" rx="8" fill="#161B22" stroke="#30363D"/>
+<g fill="#F0F6FC" font-size="14" font-weight="600"><text x="47" y="274">Off-chain · content-addressed storage</text><text x="779" y="274">On-chain commitment</text></g>
+<g fill="#9BA7B5" font-size="12"><text x="47" y="293">Images, annotations and version manifests remain off-chain</text><text x="779" y="293">Publication proof only</text></g>
+<text x="30" y="328" fill="#9BA7B5" font-size="11">Illustrative target design • not a deployed UI</text>
+</g></svg>
