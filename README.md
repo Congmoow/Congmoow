@@ -13,7 +13,7 @@
 
 `Rust` · `C# / .NET` · `TypeScript`
 
-[**Email**](mailto:congmoow@gmail.com) · **Open to Internships**
+**[congmoow@gmail.com](mailto:congmoow@gmail.com)** · [Gmail 网页写信](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com) · **Open to Internships**
 
 ---
 
