@@ -1,8 +1,8 @@
 <div align="right"><strong>简体中文</strong> · <a href="./README.en.md">English</a></div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <img src="./assets/profile-light.svg" width="100%" alt="Congmoow — Wang Zhongwu. Desktop, systems and developer tools." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Congmoow/Congmoow/raw/fae5da87d4491d5b0a010d650bb53f7768321fc5/assets/profile-dark.svg" />
+  <img src="https://github.com/Congmoow/Congmoow/raw/fae5da87d4491d5b0a010d650bb53f7768321fc5/assets/profile-light.svg" width="100%" alt="Congmoow — Wang Zhongwu. Desktop, systems and developer tools." />
 </picture>
 
 ## 关于我 · Profile
