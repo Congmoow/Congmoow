@@ -1,119 +1,94 @@
-<div align="right">
-  <a href="./README.md">简体中文</a> · <strong>English</strong>
-</div>
+<div align="right"><a href="./README.md">简体中文</a> · <strong>English</strong></div>
 
-# Wang Zhongwu · Congmoow
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
+  <img src="./assets/profile-light.svg" width="100%" alt="Congmoow — Wang Zhongwu. Desktop, systems and developer tools." />
+</picture>
 
-**Desktop Applications / Systems Engineering / AI Tooling**
+## Profile
 
-Software Engineering undergraduate, Zhejiang University of Water Resources and Electric Power · Class of 2027
+Hi, I'm Wang Zhongwu, a Software Engineering undergraduate at Zhejiang University of Water Resources and Electric Power, Class of 2027.
 
-I build local-first, high-performance and verifiable software systems, spanning desktop interactions, native runtimes, trustworthy data and polyglot service architecture.  
-Currently seeking **client / desktop development internships (Rust / C# / cross-platform)**.
+I enjoy building local-first software meant to last, exploring the connection between desktop interaction, native runtimes and trustworthy data. I care about measurable performance, data safety and architecture that can evolve over time.
 
-`Rust` · `C# / .NET` · `TypeScript`
+- **Now building:** MedProvenance, verifiable versioning and provenance for medical imaging datasets.
+- **Focus:** cross-platform desktop applications, systems engineering and AI developer tooling.
+- **Open to:** Rust / C# / cross-platform desktop development internships.
 
-**[congmoow@gmail.com](mailto:congmoow@gmail.com)** · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com) · **Open to Internships**
+[Email: congmoow@gmail.com](mailto:congmoow@gmail.com) · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com)
 
 ---
 
-## 01 / Featured Project
+## Now Building
 
-### [MedProvenance](https://github.com/Congmoow/MedProvenance)
+### [MedProvenance](https://github.com/Congmoow/MedProvenance) · `ACTIVE DEVELOPMENT`
 
-**Verifiable medical imaging dataset versioning and provenance** · `ACTIVE DEVELOPMENT`
-
-A research desktop workbench and web review portal designed to identify the exact dataset version used in an experiment, trace its changes, and verify its integrity.
-
-<a href="https://github.com/Congmoow/MedProvenance">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/medprovenance-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/medprovenance-light.svg" />
-    <img src="./assets/medprovenance-light.svg" alt="MedProvenance target version lifecycle: workspace, staging, immutable snapshot, verification and release" width="100%" />
-  </picture>
-</a>
+A verifiable medical imaging dataset versioning platform designed to trace the exact data used in each research experiment, its changes and integrity proofs.
 
 `C# / .NET 10` · `Avalonia 11` · `Rust` · `Next.js` · `PostgreSQL` · `Besu`
 
-- **Verifiable versioning:** Content addressing, incremental changesets, two-level manifests, and Merkle proofs; a design that separates off-chain snapshot commits from on-chain publication commitments.
-- **Desktop and web collaboration:** Planned Avalonia research workbench, Next.js review portal, and DICOM / NIfTI image inspection.
-- **Contract-first implementation:** OpenAPI, SQL constraints, and reproducible validation form the implementation baseline.
+Contracts, protocol reference implementations and infrastructure validation baselines are ready; the business system remains in preparation.
 
-**Validation evidence (protocol and infrastructure baseline, 2026-12-26)**
+<details>
+<summary>Architecture diagram and validation evidence</summary>
 
-| ~40 MB → ~25 KB | 42 tables | 12/12 · 15/15 |
-| :--- | :--- | :--- |
-| Top-level manifest size in 100K prostatex scenario, not total storage | Native PostgreSQL schema and constraint validation | Rust hash-engine tests · contract tests passed |
+<a href="https://github.com/Congmoow/MedProvenance"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/medprovenance-dark.svg" /><img src="./assets/medprovenance-light.svg" width="100%" alt="MedProvenance target version lifecycle / 目标版本生命周期" /></picture></a>
 
-> **Current status:** Contracts, protocol reference implementations and validation baselines are ready; the business system is still in preparation. The diagram illustrates the target design, not a deployed UI.
+Target design, not a deployed interface. Protocol and infrastructure baseline (2026-12-26): approximately 40 MB → 25 KB for the top-level manifest (100K prostatex scenario, not total storage); 42 PostgreSQL tables; 12/12 Rust hash-engine and 15/15 contract tests passed.
 
-[Source](https://github.com/Congmoow/MedProvenance) · [Target Architecture](https://github.com/Congmoow/MedProvenance/blob/main/docs/09-target-architecture-and-transition-plan.md) · [Contracts](https://github.com/Congmoow/MedProvenance/blob/main/docs/contracts/README.md) · [Database Validation](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) · [Protocol Validation](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-d091-protocol-hashes.json)
+[Architecture](https://github.com/Congmoow/MedProvenance/blob/main/docs/09-target-architecture-and-transition-plan.md) · [Contracts](https://github.com/Congmoow/MedProvenance/blob/main/docs/contracts/README.md) · [Database validation](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) · [Protocol validation](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-d091-protocol-hashes.json)
 
----
-
-## 02 / Selected Work
-
-### [QuestPilot](https://github.com/Congmoow/QuestPilot)
-
-**Local-first AI study and question-bank workbench** · `v2 Beta`
-
-A long-term project evolved from Electron v1.9 to Tauri 2 + Rust, bringing together question banks, streaming AI assistance, spaced repetition, and local learning analytics.
-
-<a href="https://github.com/Congmoow/QuestPilot">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-light.png" />
-    <img src="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-light.png" alt="Actual QuestPilot desktop application: learning analytics dashboard" width="100%" />
-  </picture>
-</a>
-
-`Rust 2024` · `Tauri 2` · `React 19` · `TypeScript` · `SQLite`
-
-- Seven Rust crates, tauri-specta typed IPC and CI contract checks, with legacy data migration and in-app updates.
-- Secure Rust proxy, OS keyring, streaming Q&A and cancellable structured ingestion, alongside offline document parsing, FSRS-5 and Typst typesetting.
-- A learner has used the project for coursework revision and practice exams, and extended it for their own workflows.
-
-[Source](https://github.com/Congmoow/QuestPilot) · [Tauri 2 Beta](https://github.com/Congmoow/QuestPilot/releases/tag/v2.0.0-beta.3) · [User Feedback](https://github.com/Congmoow/QuestPilot/issues/17)
-
-### [FlowForge](https://github.com/Congmoow/FlowForge)
-
-**Cross-platform, node-based AI workflow editor** · `v0.1.0`
-
-Combines a custom Avalonia canvas, typed ports and a streaming DAG runtime for visual editing and observable execution.
-
-<a href="https://github.com/Congmoow/FlowForge"><img src="https://raw.githubusercontent.com/Congmoow/FlowForge/main/docs/assets/flowforge-screenshot.png" alt="Actual FlowForge Windows Release stress-test canvas and performance HUD" width="100%" /></a>
-
-`C#` · `.NET 8` · `Avalonia 11` · `ReactiveUI`
-
-| 59.93 FPS | ~1.03 s | 3.07 ms |
-| :--- | :--- | :--- |
-| Mean real-window FPS, 1,000 nodes | Cold startup to window Opened | Median 100-node workflow load |
-
-- Custom canvas, viewport culling and retained draw operations; Kahn DAG scheduling, per-edge channels and cooperative cancellation.
-- Unloadable plugin isolation, OS secret storage and a versioned workflow format.
-
-Measured in specific Windows Release scenarios; environment details and raw data are documented in the repository.
-
-[Source](https://github.com/Congmoow/FlowForge) · [Download](https://github.com/Congmoow/FlowForge/releases) · [Video Demo](https://github.com/Congmoow/FlowForge/blob/main/docs/assets/flowforge-demo.mp4) · [Performance Evidence](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html)
+</details>
 
 ---
 
-## 03 / More Projects
+## Tech stack
+
+<table>
+<tr><td><strong>Desktop &amp; systems</strong><br/>Rust · C# / .NET · Tauri · Avalonia</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,cs,dotnet,tauri&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=rust,cs,dotnet,tauri&amp;theme=light" alt="Rust, C#, .NET, Tauri" /></picture></td></tr>
+<tr><td><strong>Frontend &amp; interaction</strong><br/>TypeScript · React · Next.js · Vite</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,vite&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite&amp;theme=light" alt="TypeScript, React, Next.js, Vite" /></picture></td></tr>
+<tr><td><strong>Services &amp; storage</strong><br/>Go · Node.js · PostgreSQL · SQLite · Redis</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,nodejs,postgres,sqlite,redis&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=go,nodejs,postgres,sqlite,redis&amp;theme=light" alt="Go, Node.js, PostgreSQL, SQLite, Redis" /></picture></td></tr>
+<tr><td><strong>Engineering &amp; tooling</strong><br/>Git · GitHub Actions · Docker · Vitest</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,githubactions,docker,vitest&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=git,githubactions,docker,vitest&amp;theme=light" alt="Git, GitHub Actions, Docker, Vitest" /></picture></td></tr>
+</table>
+
+---
+
+## GitHub highlights
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Congmoow&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true&amp;theme=github_dark&amp;hide_border=true" /><img src="https://github-stats-extended.vercel.app/api?username=Congmoow&amp;show_icons=true&amp;rank_icon=github&amp;include_all_commits=true&amp;theme=default&amp;hide_border=true" alt="GitHub activity statistics" width="48%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;hide_border=true" /><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" alt="Languages across public repositories" width="48%" /></picture>
+</div>
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Congmoow&amp;theme=github-dark-blue&amp;hide_border=true" /><img src="https://streak-stats.demolab.com?user=Congmoow&amp;theme=default&amp;hide_border=true" alt="GitHub contribution streak" width="64%" /></picture>
+</div>
+
+<sub>Language distribution reflects public repositories, not proficiency.</sub>
+
+---
+
+## Selected Work
 
 | Project | Highlights |
 | :--- | :--- |
-| **[RepoMapper](https://github.com/Congmoow/RepoMapper)** | Local MCP server and CLI for AI coding agents, offering incremental code dependency graphs, symbol search and change-impact analysis. `TypeScript` · `Node.js` · `MCP` |
-| **[UniMart](https://github.com/Congmoow/UniMart)** | Contract-first campus marketplace, evolved from Node/Prisma to Go services and Rust image processing, with realtime messaging, search and observability. `Go` · `Rust` · `React` · `PostgreSQL` |
+| [**QuestPilot**](https://github.com/Congmoow/QuestPilot) · v2 Beta | Local-first AI study workbench evolved from Electron to Tauri 2 + Rust, with offline document parsing, streaming AI and FSRS. [Releases](https://github.com/Congmoow/QuestPilot/releases) |
+| [**FlowForge**](https://github.com/Congmoow/FlowForge) | Cross-platform node-based AI workflow editor, with a custom Avalonia canvas and streaming DAG runtime; v0.1.0 Windows Release averaged 59.93 FPS in a 1,000-node real-window test. [Releases](https://github.com/Congmoow/FlowForge/releases) · [Performance evidence](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) |
+| [**RepoMapper**](https://github.com/Congmoow/RepoMapper) | Local MCP server and CLI for AI coding agents, featuring incremental code dependency graphs, symbol search and change-impact analysis. |
+| [**UniMart**](https://github.com/Congmoow/UniMart) | Contract-first campus marketplace with Go services, Rust image processing, realtime messaging and search. |
+
+<details>
+<summary>View actual application screenshots</summary>
+
+**QuestPilot** · Learning analytics dashboard
+
+<a href="https://github.com/Congmoow/QuestPilot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-dark.png" /><img src="https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-light.png" alt="Actual QuestPilot application" width="100%" /></picture></a>
+
+**FlowForge** · Windows stress-tested canvas
+
+<a href="https://github.com/Congmoow/FlowForge"><img src="https://raw.githubusercontent.com/Congmoow/FlowForge/main/docs/assets/flowforge-screenshot.png" alt="Actual FlowForge application" width="100%" /></a>
+
+</details>
 
 ---
 
-## 04 / Engineering Focus
-
-| Area | Technology |
-| :--- | :--- |
-| Desktop & systems | Rust · C# / .NET · Tauri · Avalonia |
-| Frontend & interaction | TypeScript · React · Next.js |
-| Services & data | Go · PostgreSQL · SQLite · Redis · Docker |
-| Engineering quality | OpenAPI / JSON Schema · GitHub Actions · xUnit / Vitest · ADR |
-
-My engineering practice emphasizes **contract-first development, measurable performance, sustainable architectural evolution, and local data security**, with reproducible tests and tangible delivery evidence.
+<div align="center"><sub>CONGMOOW · BUILD FOR CLARITY / ENGINEER FOR TRUST</sub></div>
