@@ -29,8 +29,8 @@
 
 目前已完成契约、协议参考实现与基础设施验证基线；业务系统仍在开发准备阶段。
 
-<details>
-<summary>展开架构示意与阶段性验证</summary>
+<details open>
+<summary>架构示意与阶段性验证</summary>
 
 <a href="https://github.com/Congmoow/MedProvenance"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/medprovenance-dark.svg" /><img src="./assets/medprovenance-light.svg" width="100%" alt="MedProvenance target version lifecycle / 目标版本生命周期" /></picture></a>
 
@@ -51,8 +51,8 @@
 | [**RepoMapper**](https://github.com/Congmoow/RepoMapper) | 本地 MCP 服务与 CLI，为 AI 编程助手提供增量代码依赖图、符号检索与变更影响分析。 |
 | [**UniMart**](https://github.com/Congmoow/UniMart) | 契约驱动的校园交易系统，Go 服务、Rust 图像处理、实时消息与搜索。 |
 
-<details>
-<summary>查看实际应用截图</summary>
+<details open>
+<summary>实际应用截图</summary>
 
 **QuestPilot** · 学习分析看板
 
