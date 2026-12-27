@@ -29,7 +29,7 @@ A verifiable medical imaging dataset versioning platform designed to trace the e
 
 Contracts, protocol reference implementations and infrastructure validation baselines are ready; the business system remains in preparation.
 
-<details>
+<details open>
 <summary>Architecture diagram and validation evidence</summary>
 
 <a href="https://github.com/Congmoow/MedProvenance"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/medprovenance-dark.svg" /><img src="./assets/medprovenance-light.svg" width="100%" alt="MedProvenance target version lifecycle / 目标版本生命周期" /></picture></a>
@@ -51,8 +51,8 @@ Target design, not a deployed interface. Protocol and infrastructure baseline (2
 | [**RepoMapper**](https://github.com/Congmoow/RepoMapper) | Local MCP server and CLI for AI coding agents, featuring incremental code dependency graphs, symbol search and change-impact analysis. |
 | [**UniMart**](https://github.com/Congmoow/UniMart) | Contract-first campus marketplace with Go services, Rust image processing, realtime messaging and search. |
 
-<details>
-<summary>View actual application screenshots</summary>
+<details open>
+<summary>Actual application screenshots</summary>
 
 **QuestPilot** · Learning analytics dashboard
 
