@@ -48,7 +48,7 @@ Target design, not a deployed interface. Protocol and infrastructure baseline (2
 | :--- | :--- |
 | [**QuestPilot**](https://github.com/Congmoow/QuestPilot) · v2 Beta | Local-first AI study workbench evolved from Electron to Tauri 2 + Rust, with offline document parsing, streaming AI and FSRS. [Releases](https://github.com/Congmoow/QuestPilot/releases) |
 | [**FlowForge**](https://github.com/Congmoow/FlowForge) | Cross-platform node-based AI workflow editor, with a custom Avalonia canvas and streaming DAG runtime; v0.1.0 Windows Release averaged 59.93 FPS in a 1,000-node real-window test. [Releases](https://github.com/Congmoow/FlowForge/releases) · [Performance evidence](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) |
-| [**RepoMapper**](https://github.com/Congmoow/RepoMapper) | Local MCP server and CLI for AI coding agents, featuring incremental code dependency graphs, symbol search and change-impact analysis. |
+| [**RepoWeft**](https://github.com/Congmoow/RepoWeft) | Local MCP server and CLI for AI coding agents, featuring incremental code dependency graphs, symbol search and change-impact analysis. |
 | [**UniMart**](https://github.com/Congmoow/UniMart) | Contract-first campus marketplace with Go services, Rust image processing, realtime messaging and search. |
 
 <details open>
