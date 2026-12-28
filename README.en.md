@@ -29,7 +29,7 @@ MedProvenance is a proposed verifiable dataset versioning platform for medical i
 
 **Current stage:** protocol and contract reference implementations and infrastructure validation baselines are complete (Stage 0 / D-091); image import, review, and other application workflows are not yet implemented.
 
-| [40 MB → 25 KB](https://github.com/Congmoow/MedProvenance/blob/main/docs/05-decision-log.md) | [42 tables](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) | [12/12 · 15/15](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-d091-protocol-hashes.json) |
+| [40 MB → 25 KB](https://github.com/Congmoow/MedProvenance/blob/main/docs/05-decision-log.md) | [42 tables](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) | [12/12 · 15/15](https://github.com/Congmoow/MedProvenance/blob/4e5b8a8508a24bac6800f0d582ffed316d88257a/docs/04-research-design-and-open-questions.md#L810-L813) |
 | :---: | :---: | :---: |
 | Top-level manifest, 100K scenario | Native PostgreSQL baseline | Rust hash engine · contract tests |
 
@@ -57,11 +57,11 @@ A local-first AI study workbench migrated from Electron to Tauri 2 + Rust, with 
 
 A cross-platform node-based AI workflow editor powered by a custom Avalonia canvas and streaming DAG runtime.
 
-**Engineering highlight:** 1,000-node real-window tests on Windows averaged 59.93 FPS in the v0.1.0 Release and 64.38 FPS in the v0.2.0-preview (.NET 11 / Avalonia 12).
+**Engineering highlight:** 1,000-node real-window tests on Windows averaged 59.93 FPS in a historical Release build (`7764672`) and 64.38 FPS in a local v0.2.0 preview (.NET 11 / Avalonia 12).
 
 <a href="https://github.com/Congmoow/FlowForge"><img src="https://raw.githubusercontent.com/Congmoow/FlowForge/main/docs/assets/flowforge-screenshot.png" alt="Actual FlowForge node workflow canvas" width="78%" /></a>
 
-[Releases](https://github.com/Congmoow/FlowForge/releases) · [v0.1.0 performance evidence](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) · [Preview benchmark](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/desktop-preview.md)
+[Releases](https://github.com/Congmoow/FlowForge/releases) · [Historical build performance evidence](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) · [Preview benchmark](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/desktop-preview.md)
 
 ### [RepoWeft](https://github.com/Congmoow/RepoWeft) · `AGENT SKILL`
 

@@ -29,7 +29,7 @@ MedProvenance 希望为医学影像科研团队提供可核验的数据版本管
 
 **当前阶段：** 协议、契约参考实现与基础设施验证基线已完成（Stage 0 / D-091）；影像导入、审阅等业务功能尚待实现。
 
-| [40 MB → 25 KB](https://github.com/Congmoow/MedProvenance/blob/main/docs/05-decision-log.md) | [42 张表](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) | [12/12 · 15/15](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-d091-protocol-hashes.json) |
+| [40 MB → 25 KB](https://github.com/Congmoow/MedProvenance/blob/main/docs/05-decision-log.md) | [42 张表](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json) | [12/12 · 15/15](https://github.com/Congmoow/MedProvenance/blob/4e5b8a8508a24bac6800f0d582ffed316d88257a/docs/04-research-design-and-open-questions.md#L810-L813) |
 | :---: | :---: | :---: |
 | 100K 场景顶层清单 | 原生 PostgreSQL 基线 | Rust 哈希引擎 · 合约测试 |
 
@@ -57,11 +57,11 @@ MedProvenance 希望为医学影像科研团队提供可核验的数据版本管
 
 跨平台节点式 AI 工作流编辑器，基于 Avalonia 自绘画布与流式 DAG 运行时。
 
-**工程亮点：** Windows 实窗千节点压测，v0.1.0 Release 平均 59.93 FPS；v0.2.0-preview（.NET 11 / Avalonia 12）实测平均 64.38 FPS。
+**工程亮点：** Windows 实窗千节点压测：历史 Release 构建（`7764672`）平均 59.93 FPS；v0.2.0-preview（.NET 11 / Avalonia 12）本地实测平均 64.38 FPS。
 
 <a href="https://github.com/Congmoow/FlowForge"><img src="https://raw.githubusercontent.com/Congmoow/FlowForge/main/docs/assets/flowforge-screenshot.png" alt="FlowForge 实际节点工作流画布" width="78%" /></a>
 
-[发布记录](https://github.com/Congmoow/FlowForge/releases) · [v0.1.0 性能证据](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) · [预览版实测](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/desktop-preview.md)
+[发布记录](https://github.com/Congmoow/FlowForge/releases) · [历史构建性能证据](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) · [预览版实测](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/desktop-preview.md)
 
 ### [RepoWeft](https://github.com/Congmoow/RepoWeft) · `AGENT SKILL`
 
