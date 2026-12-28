@@ -67,6 +67,16 @@ A contract-first campus marketplace using Go services and Rust image processing.
 
 ---
 
+## Language Breakdown
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;hide_border=true" /><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" alt="Languages across public repositories" width="400" /></picture>
+</div>
+
+<sub>Language distribution is based on public repositories, not proficiency.</sub>
+
+---
+
 [Email: congmoow@gmail.com](mailto:congmoow@gmail.com) · [Compose in Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com)
 
 <sub>BUILD FOR CLARITY / ENGINEER FOR TRUST</sub>

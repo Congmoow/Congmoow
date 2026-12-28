@@ -67,6 +67,16 @@ Avalonia 自绘节点工作流画布；Windows 千节点实窗测试，历史 Re
 
 ---
 
+## 语言构成 · Language Breakdown
+
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;hide_border=true" /><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" alt="Languages across public repositories" width="400" /></picture>
+</div>
+
+<sub>语言占比分布来自公开仓库，不代表熟练程度。</sub>
+
+---
+
 [联系我：congmoow@gmail.com](mailto:congmoow@gmail.com) · [Gmail 网页写信](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com)
 
 <sub>BUILD FOR CLARITY / ENGINEER FOR TRUST</sub>
