@@ -1,82 +1,80 @@
-<div align="right"><strong>简体中文</strong> · <a href="./README.en.md">English</a></div>
+## 王忠武 · 客户端开发实习
+
+2027 届 · 浙江水利水电学院软件工程本科<br>
+[congmoow@gmail.com](mailto:congmoow@gmail.com) · [English](./README.en.md)
+
+**[QuestPilot](https://github.com/Congmoow/QuestPilot) · 跨平台交付**　Rust / Tauri<br>
+这款本地题库应用能从 Word 和 PDF 导入题目，按练习情况安排复习。已发布 [Windows 和 macOS 版](https://github.com/Congmoow/QuestPilot/releases/latest)。
+
+**[FlowForge](https://github.com/Congmoow/FlowForge) · 自绘画布**　C# / Avalonia<br>
+我为工作流编辑器实现了节点拖拽、连线和错误定位，还用 1,000 个节点测试了画布平移性能。[看 30 秒演示](https://github.com/Congmoow/FlowForge/blob/main/docs/assets/flowforge-demo.gif)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/monogram-card-fieldnotes-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/monogram-card-fieldnotes-light.svg" width="100%" alt="Congmoow · Engineering Field Notes · 手写签名与香槟金 C" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/fieldnotes-desktop-dark.jpg">
+  <img src="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/fieldnotes-desktop-light.jpg" width="100%" alt="左侧是 QuestPilot 的复习计划和学习记录，右侧是 FlowForge 中读取、遍历和输出订单的工作流">
 </picture>
 
-**我是王忠武（Congmoow）。** 我喜欢把软件里说不清楚的事，做成能被验证的记录。
+## 技术栈
 
-浙江水利水电学院 · 软件工程 2027 届本科生 · Rust / C#/.NET · 跨平台桌面与系统工程 · **寻找客户端开发实习**
+- **[桌面交互](https://github.com/Congmoow/FlowForge/blob/main/Directory.Packages.props)**　C# · .NET · Avalonia · ReactiveUI
+- **[本地存储与异步任务](https://github.com/Congmoow/QuestPilot/blob/main/Cargo.toml)**　Rust · Tauri · Tokio · SQLite · SQLx
+- **[界面与图表](https://github.com/Congmoow/QuestPilot/blob/main/apps/desktop/package.json)**　TypeScript · React · Vite · ECharts
+- **[测试与交付](https://github.com/Congmoow/QuestPilot/blob/main/.github/workflows/ci.yml)**　[xUnit](https://github.com/Congmoow/FlowForge/blob/main/Directory.Packages.props) · Vitest · Playwright · Git · GitHub Actions
 
----
+<details>
+<summary>更多项目与技术 · 服务端、工具与协议验证</summary>
 
-## 最近在做 · [MedProvenance](https://github.com/Congmoow/MedProvenance)
+**[UniMart](https://github.com/Congmoow/UniMart)**　Go · PostgreSQL · Redis · WebSocket · Docker Compose · k6<br>
+校园二手交易系统。在 k6 模拟的八人抢购中，[一单成功，七单冲突](https://github.com/Congmoow/UniMart#-benchmarks--verification)。
 
-**上个月那次研究实验，用的究竟是哪一版影像和标注？**
+**[RepoWeft](https://github.com/Congmoow/RepoWeft)**　Node.js · MCP · Zod<br>
+为编程助手构建本地代码索引。在两个仓库上，[六轮 CLI 与 MCP 查询](https://github.com/Congmoow/RepoWeft/blob/main/docs/skill-first-validation.md)的结果一致。
 
-我在探索医学影像科研数据的可信版本管理，让每次实验所依赖的具体数据、变更与完整性证明都能够追溯。目前处于 Stage 0 / D-091：协议、契约参考实现与基础设施基线已验证，影像导入及审阅等业务功能尚未实现。
+**[MedProvenance](https://github.com/Congmoow/MedProvenance)**　Next.js · Python · Solidity · Foundry<br>
+我的毕业设计，研究医学影像和标注的版本追溯。Web 端已有工程骨架，[协议通过跨语言验证](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/README.md)，实际影像导入与审阅仍待实现。
 
-### 约 40 MB → 约 25 KB
+</details>
 
-10 万条目 prostatex 样例的**顶层版本清单**，不是整个数据集的压缩率。
+## 工程手记
 
-[决策记录 ↗](https://github.com/Congmoow/MedProvenance/blob/main/docs/05-decision-log.md) · [D-091 协议验证 ↗](https://github.com/Congmoow/MedProvenance/blob/4e5b8a8508a24bac6800f0d582ffed316d88257a/docs/04-research-design-and-open-questions.md#L810-L813) · [设计中的工作流 ↗](./assets/medprovenance-light.svg)
+**升级题库，最后一步写入失败怎么办？**<br>
+QuestPilot 先备份 SQLite 数据库，再用一个事务迁移表结构和数据。我故意让最后一次日志写入失败，验证旧表能恢复、备份可读、升级能重试。[看恢复测试](https://github.com/Congmoow/QuestPilot/blob/cbbfb05cf09335f7100372bba0a6e0e3e22e7cde/crates/qp-store/tests/integration/upgrade_recovery.rs#L68-L112)
 
-阶段性验证（2026-12-26）：[原生 PostgreSQL 42 张表](https://github.com/Congmoow/MedProvenance/blob/main/docs/reviews/2026-12-26-greenfield-native-pg.json)；Rust 哈希引擎 12/12、Foundry 合约 15/15 测试通过。
+**保存时又加了一个节点，应该提示未保存吗？**<br>
+FlowForge 只把开始写入时的版本标为已保存。新增节点后，编辑器仍提示有未保存的修改，撤销后提示才消失。[看保存测试](https://github.com/Congmoow/FlowForge/blob/5246f4f37896a809cc891486ca5a3c335df3a931/tests/FlowForge.App.Tests/Workflow/DocumentSessionTests.cs#L58-L84)
 
-`C# / .NET 10` · `Avalonia 11` · `Rust` · `Next.js` · `PostgreSQL` · `Besu`
+**千节点画布平移时，绘制有多快？**<br>
+在 FlowForge 的 Windows 本地预览版中，连续平移画布 30 秒，背景层平均每秒绘制 **64.38 次**。[看测试条件和原始数据](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/desktop-preview.md)
 
----
+## 公开仓库语言构成
 
-## 两扇桌面窗口 · Desktop Work
+**TypeScript**&nbsp;40.88% · **Rust**&nbsp;27.33% · **C#**&nbsp;14.87% · **Go**&nbsp;6.46% · **JavaScript**&nbsp;5.21% · 其余 9 项&nbsp;5.24%
+
+<details>
+<summary>查看全部 14 项 · 2026-12-28</summary>
+
+| 语言或文件类型 | 占比 |
+| --- | ---: |
+| TypeScript | 40.88% |
+| Rust | 27.33% |
+| C# | 14.87% |
+| Go | 6.46% |
+| JavaScript | 5.21% |
+| CSS | 1.52% |
+| Python | 1.39% |
+| Solidity | 0.97% |
+| PowerShell | 0.94% |
+| Shell | 0.18% |
+| Dockerfile | 0.09% |
+| PLpgSQL | 0.08% |
+| HTML | 0.04% |
+| Swift | 0.03% |
+
+汇总 5 个公开代码仓库的 [GitHub 语言统计](https://docs.github.com/en/rest/repos/repos#list-repository-languages)，按各项字节数占总字节数的比例计算。四舍五入后合计可能略有偏差。
+
+</details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/fieldnotes-desktop-dark.jpg" />
-  <img src="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/fieldnotes-desktop-light.jpg" width="100%" alt="两幅真实应用截图近景：左为 QuestPilot 的学习分析看板，右为 FlowForge 的节点工作流画布" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/monogram-card-fieldnotes-dark.svg">
+  <img src="https://raw.githubusercontent.com/Congmoow/Congmoow/main/assets/monogram-card-fieldnotes-light.svg" width="228" alt="Congmoow 手写签名">
 </picture>
-
-**[QuestPilot](https://github.com/Congmoow/QuestPilot)** · 为什么把桌面端从 Electron 迁到 Tauri + Rust？<br/>
-本地优先 AI 学习工作台，支持离线文档解析、流式 AI 与 FSRS 复习。<br/>
-[Windows x64 v2.0.0-beta.4 预览版 ↗](https://github.com/Congmoow/QuestPilot/releases/tag/v2.0.0-beta.4) · [完整界面 ↗](https://raw.githubusercontent.com/Congmoow/QuestPilot/main/docs/images/dashboard-light.png)
-
-**[FlowForge](https://github.com/Congmoow/FlowForge)** · 一千个节点同时出现在画布上，交互还能流畅吗？<br/>
-Avalonia 自绘节点工作流画布；Windows 千节点实窗测试，历史 Release 构建（`7764672`）平均 59.93 FPS，本地 v0.2.0-preview（.NET 11 / Avalonia 12）实测平均 64.38 FPS。<br/>
-[历史构建证据 ↗](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) · [预览版实测 ↗](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/desktop-preview.md) · [完整界面 ↗](https://raw.githubusercontent.com/Congmoow/FlowForge/main/docs/assets/flowforge-screenshot.png)
-
----
-
-## 两条工具手记 · Engineering Notes
-
-**[RepoWeft](https://github.com/Congmoow/RepoWeft)** · 修改文件前，先知道它会影响谁。<br/>
-面向 AI 编程助手的本地代码导航 Skill + CLI + 持久化索引，MCP 可选。102 项测试通过；两套真实仓库的 6 轮 CLI/MCP 查询结果一致。 [Skill ↗](https://github.com/Congmoow/RepoWeft/blob/main/skills/repo-weft/SKILL.md) · [验证报告 ↗](https://github.com/Congmoow/RepoWeft/blob/main/docs/skill-first-validation.md)
-
-**[UniMart](https://github.com/Congmoow/UniMart)** · 八个用户同时抢单，怎样验证不会超卖？<br/>
-契约驱动的校园交易系统，使用 Go 服务和 Rust 图像处理。k6 的 8 VU 并发测试中，1 次成功、7 次冲突、0 超卖。 [验证报告 ↗](https://github.com/Congmoow/UniMart#-benchmarks--verification)
-
----
-
-## 技术栈 · Tech Stack
-
-<table>
-<tr><td><strong>核心方向</strong><br/>Rust · C#/.NET · Tauri · Avalonia</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,cs,dotnet,tauri&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=rust,cs,dotnet,tauri&amp;theme=light" alt="Rust, C#, .NET, Tauri" /></picture></td></tr>
-<tr><td><strong>前端与交互</strong><br/>TypeScript · React · Next.js · Vite</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,nextjs,vite&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite&amp;theme=light" alt="TypeScript, React, Next.js, Vite" /></picture></td></tr>
-<tr><td><strong>服务与数据</strong><br/>Go · Node.js · PostgreSQL · SQLite · Redis</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,nodejs,postgres,sqlite,redis&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=go,nodejs,postgres,sqlite,redis&amp;theme=light" alt="Go, Node.js, PostgreSQL, SQLite, Redis" /></picture></td></tr>
-<tr><td><strong>工程工具</strong><br/>Git · GitHub Actions · Docker · Vitest</td><td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,githubactions,docker,vitest&amp;theme=dark" /><img src="https://skillicons.dev/icons?i=git,githubactions,docker,vitest&amp;theme=light" alt="Git, GitHub Actions, Docker, Vitest" /></picture></td></tr>
-</table>
-
----
-
-## 语言构成 · Language Breakdown
-
-<div align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;hide_border=true" /><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Congmoow&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;hide_border=true" alt="Languages across public repositories" width="400" /></picture>
-</div>
-
-<sub>语言占比分布来自公开仓库，不代表熟练程度。</sub>
-
----
-
-[联系我：congmoow@gmail.com](mailto:congmoow@gmail.com) · [Gmail 网页写信](https://mail.google.com/mail/?view=cm&fs=1&to=congmoow%40gmail.com)
-
-<sub>BUILD FOR CLARITY / ENGINEER FOR TRUST</sub>
