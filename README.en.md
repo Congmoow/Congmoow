@@ -1,8 +1,8 @@
 <div align="right"><a href="./README.md">简体中文</a> · <strong>English</strong></div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Congmoow/Congmoow/raw/b0243a5546ad0b577930df8212dee21aa800e8c6/assets/signature-card-dark.svg" />
-  <img src="https://github.com/Congmoow/Congmoow/raw/b0243a5546ad0b577930df8212dee21aa800e8c6/assets/signature-card-light.svg" width="100%" alt="Congmoow · Wang Zhongwu · Desktop and systems engineering · congmoow@gmail.com · Open to internships" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Congmoow/Congmoow/raw/5344e2a5b9ae8e36d0e7017d2e5ac99c9c8d5079/assets/signature-card-dark.svg" />
+  <img src="https://github.com/Congmoow/Congmoow/raw/5344e2a5b9ae8e36d0e7017d2e5ac99c9c8d5079/assets/signature-card-light.svg" width="100%" alt="Congmoow · Wang Zhongwu · Desktop and systems engineering · Open to internships" />
 </picture>
 
 ## Profile
