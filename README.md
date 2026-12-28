@@ -48,7 +48,7 @@
 | :--- | :--- |
 | [**QuestPilot**](https://github.com/Congmoow/QuestPilot) · v2 Beta | 本地优先 AI 学习工作台，从 Electron 迁移至 Tauri 2 + Rust，支持离线文档解析、流式 AI 与 FSRS。 [Releases](https://github.com/Congmoow/QuestPilot/releases) |
 | [**FlowForge**](https://github.com/Congmoow/FlowForge) | 跨平台节点式 AI 工作流编辑器，Avalonia 自绘画布与流式 DAG 运行时；v0.1.0 Windows Release 1,000 节点实窗平均 59.93 FPS。 [Releases](https://github.com/Congmoow/FlowForge/releases) · [性能证据](https://github.com/Congmoow/FlowForge/blob/main/docs/perf/fps-vs-node-count.html) |
-| [**RepoMapper**](https://github.com/Congmoow/RepoMapper) | 本地 MCP 服务与 CLI，为 AI 编程助手提供增量代码依赖图、符号检索与变更影响分析。 |
+| [**RepoWeft**](https://github.com/Congmoow/RepoWeft) | 本地 MCP 服务与 CLI，为 AI 编程助手提供增量代码依赖图、符号检索与变更影响分析。 |
 | [**UniMart**](https://github.com/Congmoow/UniMart) | 契约驱动的校园交易系统，Go 服务、Rust 图像处理、实时消息与搜索。 |
 
 <details open>
